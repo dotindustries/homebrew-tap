@@ -5,23 +5,23 @@
 class Vx < Formula
   desc "Vault-backed secret manager for monorepos"
   homepage "https://github.com/dotindustries/vx"
-  version "0.0.4"
+  version "0.0.5"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/dotindustries/vx/releases/download/v0.0.4/vx_0.0.4_darwin_amd64.tar.gz"
-      sha256 "180e1e1cfde76156b12de91f1cedaf8209da64fb2d864ec57efe9bb4bbd3a92c"
+      url "https://github.com/dotindustries/vx/releases/download/v0.0.5/vx_0.0.5_darwin_amd64.tar.gz"
+      sha256 "e88eb0aa2165ff50e6b7199a5916e3c9db7429793aaea7169c5679c891be3371"
 
-      def install
+      define_method(:install) do
         bin.install "vx"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/dotindustries/vx/releases/download/v0.0.4/vx_0.0.4_darwin_arm64.tar.gz"
-      sha256 "d9cb7ffa47f05b138e395cfe1c038c09a4a0ee48ff934eeb050d5bf63ccf44cf"
+      url "https://github.com/dotindustries/vx/releases/download/v0.0.5/vx_0.0.5_darwin_arm64.tar.gz"
+      sha256 "eb423e583be8a97630ea58e76068229f4bdef424ab3d2f817863309b19e6d9d8"
 
-      def install
+      define_method(:install) do
         bin.install "vx"
       end
     end
@@ -29,16 +29,16 @@ class Vx < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/dotindustries/vx/releases/download/v0.0.4/vx_0.0.4_linux_amd64.tar.gz"
-      sha256 "4dd14a85539ce082addeebee0dfb9a5f807330ba4fe311163eb730c1eb53eb76"
-      def install
+      url "https://github.com/dotindustries/vx/releases/download/v0.0.5/vx_0.0.5_linux_amd64.tar.gz"
+      sha256 "b196dbf967ab9c507627c900e6dfd6136190d6fd84bc35304c2b44b08d2ce3b6"
+      define_method(:install) do
         bin.install "vx"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/dotindustries/vx/releases/download/v0.0.4/vx_0.0.4_linux_arm64.tar.gz"
-      sha256 "9f47f00c3e5041fe7cb7b9edfafc01de50127a757f3f877a48f265d9c077d354"
-      def install
+      url "https://github.com/dotindustries/vx/releases/download/v0.0.5/vx_0.0.5_linux_arm64.tar.gz"
+      sha256 "c7ebb726dd4f562ef0629c483a9166e34852d901363a3f0e245a16e21b414f04"
+      define_method(:install) do
         bin.install "vx"
       end
     end
