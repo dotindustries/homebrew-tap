@@ -5,21 +5,21 @@
 class Vx < Formula
   desc "Vault-backed secret manager for monorepos"
   homepage "https://github.com/dotindustries/vx"
-  version "0.0.5"
+  version "0.0.6"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/dotindustries/vx/releases/download/v0.0.5/vx_0.0.5_darwin_amd64.tar.gz"
-      sha256 "e88eb0aa2165ff50e6b7199a5916e3c9db7429793aaea7169c5679c891be3371"
+      url "https://github.com/dotindustries/vx/releases/download/v0.0.6/vx_0.0.6_darwin_amd64.tar.gz"
+      sha256 "4c428ab05cb3520a43d64a738adb5be71325d37392d3ebb2895ada96c9163f34"
 
       define_method(:install) do
         bin.install "vx"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/dotindustries/vx/releases/download/v0.0.5/vx_0.0.5_darwin_arm64.tar.gz"
-      sha256 "eb423e583be8a97630ea58e76068229f4bdef424ab3d2f817863309b19e6d9d8"
+      url "https://github.com/dotindustries/vx/releases/download/v0.0.6/vx_0.0.6_darwin_arm64.tar.gz"
+      sha256 "47f36ee0db786cbf90fcae4a5de3d473f057b8d07581905e1fe3a88a6a371274"
 
       define_method(:install) do
         bin.install "vx"
@@ -29,15 +29,15 @@ class Vx < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/dotindustries/vx/releases/download/v0.0.5/vx_0.0.5_linux_amd64.tar.gz"
-      sha256 "b196dbf967ab9c507627c900e6dfd6136190d6fd84bc35304c2b44b08d2ce3b6"
+      url "https://github.com/dotindustries/vx/releases/download/v0.0.6/vx_0.0.6_linux_amd64.tar.gz"
+      sha256 "9d7bd342d27810366ca4d381cb79015000a8c4007a6fd21535ed1c6459159c1f"
       define_method(:install) do
         bin.install "vx"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/dotindustries/vx/releases/download/v0.0.5/vx_0.0.5_linux_arm64.tar.gz"
-      sha256 "c7ebb726dd4f562ef0629c483a9166e34852d901363a3f0e245a16e21b414f04"
+      url "https://github.com/dotindustries/vx/releases/download/v0.0.6/vx_0.0.6_linux_arm64.tar.gz"
+      sha256 "891b6407beb1f4f792381fd91fdc8dbb5b9850c4b5ca8c0ec06fee7c2df9f5a9"
       define_method(:install) do
         bin.install "vx"
       end
